@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 
 class Coffee:
+    # Initialize a coffee with a size and price.
     def __init__(self, size, price):
         self.size = size
         self.price = price
 
+    # Get the current coffee size.    
+
     @property
     def size(self):
         return self._size
+
+    # Validate the coffee size.
 
     @size.setter
     def size(self, value):
@@ -15,6 +20,8 @@ class Coffee:
             self._size = value
         else:
             print("size must be Small, Medium, or Large")
+
+    # Display a message and increase the coffee price by 1.        
 
     def tip(self):
         print("This coffee is great, here’s a tip!")
